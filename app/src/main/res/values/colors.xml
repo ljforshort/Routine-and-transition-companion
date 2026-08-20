@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Low-stimulus palette (mirrors the Compose UserModeTheme). -->
+    <color name="rtc_background">#FFF7FAFC</color>
+    <color name="rtc_surface">#FFE8EEF3</color>
+    <color name="rtc_primary">#FF2E5A87</color>
+    <color name="rtc_on_surface">#FF1B2733</color>
+    <color name="ic_launcher_background">#FF2E5A87</color>
+</resources>

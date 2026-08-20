@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme; Compose applies the low-stimulus Material 3 theme at runtime. -->
+    <style name="Theme.RtcCompanion" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/rtc_background</item>
+        <item name="android:navigationBarColor">@color/rtc_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

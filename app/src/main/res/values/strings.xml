@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Routine Companion</string>
+    <string name="accessibility_service_label">Routine Companion app detection</string>
+    <string name="accessibility_service_description">Detects when apps are opened so the Routine Companion can gently remind you of your planned activity. No data leaves your device.</string>
+    <string name="detection_channel_name">Schedule monitoring</string>
+    <string name="detection_notification_title">Routine Companion is active</string>
+    <string name="detection_notification_text">Helping you follow your schedule</string>
+    <string name="warning_channel_name">Transition warnings</string>
+    <string name="overlay_channel_name">Pause reminders</string>
+</resources>
